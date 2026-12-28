@@ -43,7 +43,7 @@ python hello_window.py
 Запуск формы с суммой чисел:
 
 ```bash
-python sum_form.py
+./run.sh sum_form.py
 ```
 
 ## Если Tkinter не найден
