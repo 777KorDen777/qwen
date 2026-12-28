@@ -11,7 +11,7 @@ set -e  # останавливаться при первой ошибке
 cd "$(dirname "$0")"
 
 VENV_DIR="venv"
-APP="hello_window.py"
+APP="${1:-hello_window.py}"   # по умолчанию hello_window.py, можно передать свой файл
 
 # --- 1. Создание виртуального окружения (если отсутствует) ---
 if [ ! -f "$VENV_DIR/bin/activate" ]; then
